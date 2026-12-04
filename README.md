@@ -7,7 +7,7 @@
 
 PHP client for NetSuite SuiteTalk web services. Maintained fork of
 [netsuitephp/netsuite-php](https://github.com/netsuitephp/netsuite-php) with the same
-API and generated `NetSuite\Classes`, PHP 7.4+ support, and an optional REST transport
+API and generated `NetSuite\Classes`, PHP 7.4+ support, and an optional experimental REST transport
 for the retirement of SOAP web services.
 
 ## Installation
@@ -73,6 +73,10 @@ With `host` set to `https://webservices.netsuite.com`, the client first looks up
 account domain, which costs one extra request per service instance.
 
 ## REST transport
+
+> **Experimental.** Built from the Oracle REST documentation and unit-tested against
+> mocked HTTP; not yet verified on a live NetSuite account. Please report results,
+> working or not, in [issues](https://github.com/max-dernovyi/netsuite-php/issues).
 
 NetSuite is retiring SOAP web services: no new SOAP integrations from 2027.1, and all
 SOAP endpoints are disabled with 2028.2
